@@ -6,6 +6,8 @@ var score = 0
 func add_point():
 	score += 1
 	user_interface.text = "Score: " + str(score)
+	if score >= 50:
+		on_sonic_level_completed()
 
 func on_sonic_level_completed() -> void:
 	LvlSwitcher.sonic_lvl += 1
