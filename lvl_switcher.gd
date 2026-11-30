@@ -1,4 +1,4 @@
 extends Node
 
-var sonic_lvl := 1
-var mario_lvl := 1
+var sonic_lvl: int = 1
+var mario_lvl: int = 1
