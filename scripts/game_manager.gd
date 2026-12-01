@@ -13,6 +13,7 @@ func add_point():
 
 func on_sonic_level_completed() -> void:
 	LvlSwitcher.sonic_lvl += 1
+	LvlSwitcher.switch_level()
 
 func on_mario_level_completed() -> void:
 	LvlSwitcher.mario_lvl += 1
