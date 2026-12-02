@@ -12,8 +12,8 @@ dest_files=["res://.godot/imported/1.mp3-67fba352ad8ebdf90b05697aa2956f96.mp3str
 
 [params]
 
-loop=false
-loop_offset=0
-bpm=0
+loop=true
+loop_offset=0.0
+bpm=0.0
 beat_count=0
 bar_beats=4

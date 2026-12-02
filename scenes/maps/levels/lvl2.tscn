@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dqpwx25827a7c" path="res://scenes/player.tscn" id="2_57dvi"]
 [ext_resource type="Script" uid="uid://dqni1kblntodj" path="res://scripts/game_manager.gd" id="2_iav2e"]
 [ext_resource type="PackedScene" uid="uid://bq65ohyvuyyal" path="res://scenes/mario.tscn" id="4_xb3kr"]
-[ext_resource type="AudioStream" uid="uid://b5voc6v8y0js1" path="res://assets/music/Sonic/2.mp3" id="5_judve"]
+[ext_resource type="AudioStream" uid="uid://b6cp3ptukuqtb" path="res://assets/music/Mario/1.mp3" id="5_judve"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_57dvi"]
 texture = ExtResource("1_ty0hm")
@@ -2997,7 +2997,7 @@ position_smoothing_enabled = true
 
 [node name="Music" type="AudioStreamPlayer2D" parent="Player" unique_id=1239518139]
 stream = ExtResource("5_judve")
-volume_db = 10.0
+volume_db = 24.0
 autoplay = true
 
 [node name="Player2" parent="." unique_id=1609882602 instance=ExtResource("4_xb3kr")]
