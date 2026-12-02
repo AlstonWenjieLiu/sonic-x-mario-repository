@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bwsgdj6e6kl43" path="res://scenes/game_manager_scene.tscn" id="1_pomcp"]
 [ext_resource type="Texture2D" uid="uid://b50osabqpa8br" path="res://assets/sprites/worlds/smb1/tileset.png" id="1_ty0hm"]
 [ext_resource type="PackedScene" uid="uid://dqpwx25827a7c" path="res://scenes/player.tscn" id="2_57dvi"]
+[ext_resource type="PackedScene" uid="uid://bq65ohyvuyyal" path="res://scenes/mario.tscn" id="4_xb3kr"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_57dvi"]
 texture = ExtResource("1_ty0hm")
@@ -2984,3 +2985,5 @@ layer_0/tile_data = PackedInt32Array(2490368, 65536, 0, 2490369, 65536, 0, 24903
 
 [node name="Player" parent="." unique_id=2057245359 instance=ExtResource("2_57dvi")]
 position = Vector2(75, 513)
+
+[node name="Player2" parent="." unique_id=1609882602 instance=ExtResource("4_xb3kr")]
