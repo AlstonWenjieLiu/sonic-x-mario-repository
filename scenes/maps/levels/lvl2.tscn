@@ -2992,6 +2992,7 @@ layer_0/tile_data = PackedInt32Array(2490368, 65536, 0, 2490369, 65536, 0, 24903
 position = Vector2(75, 513)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=813241517]
+zoom = Vector2(1.5, 1.5)
 position_smoothing_enabled = true
 
 [node name="Music" type="AudioStreamPlayer2D" parent="Player" unique_id=1239518139]
