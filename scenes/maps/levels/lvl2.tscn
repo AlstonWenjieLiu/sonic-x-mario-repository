@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dlh8ec2jw7yu6"]
 
+[ext_resource type="PackedScene" uid="uid://bwsgdj6e6kl43" path="res://scenes/game_manager_scene.tscn" id="1_pomcp"]
 [ext_resource type="Texture2D" uid="uid://b50osabqpa8br" path="res://assets/sprites/worlds/smb1/tileset.png" id="1_ty0hm"]
 [ext_resource type="PackedScene" uid="uid://dqpwx25827a7c" path="res://scenes/player.tscn" id="2_57dvi"]
 
@@ -2973,6 +2974,8 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_57dvi")
 
 [node name="Lvl2" type="Node2D" unique_id=1706823960]
+
+[node name="game_manager_scene" parent="." unique_id=1608612700 instance=ExtResource("1_pomcp")]
 
 [node name="TileMap" type="TileMap" parent="." unique_id=578848871]
 tile_set = SubResource("TileSet_xo1jy")
