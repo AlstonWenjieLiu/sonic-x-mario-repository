@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bwsgdj6e6kl43" path="res://scenes/game_manager_scene.tscn" id="1_pomcp"]
 [ext_resource type="Texture2D" uid="uid://b50osabqpa8br" path="res://assets/sprites/worlds/smb1/tileset.png" id="1_ty0hm"]
 [ext_resource type="PackedScene" uid="uid://dqpwx25827a7c" path="res://scenes/player.tscn" id="2_57dvi"]
+[ext_resource type="Script" uid="uid://dqni1kblntodj" path="res://scripts/game_manager.gd" id="2_iav2e"]
 [ext_resource type="PackedScene" uid="uid://bq65ohyvuyyal" path="res://scenes/mario.tscn" id="4_xb3kr"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_57dvi"]
@@ -2978,6 +2979,9 @@ sources/0 = SubResource("TileSetAtlasSource_57dvi")
 
 [node name="game_manager_scene" parent="." unique_id=1608612700 instance=ExtResource("1_pomcp")]
 
+[node name="GameManager" type="Node" parent="." unique_id=534817596]
+script = ExtResource("2_iav2e")
+
 [node name="TileMap" type="TileMap" parent="." unique_id=578848871]
 tile_set = SubResource("TileSet_xo1jy")
 format = 2
@@ -2985,5 +2989,7 @@ layer_0/tile_data = PackedInt32Array(2490368, 65536, 0, 2490369, 65536, 0, 24903
 
 [node name="Player" parent="." unique_id=2057245359 instance=ExtResource("2_57dvi")]
 position = Vector2(75, 513)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=813241517]
 
 [node name="Player2" parent="." unique_id=1609882602 instance=ExtResource("4_xb3kr")]
