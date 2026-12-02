@@ -2995,5 +2995,6 @@ position = Vector2(75, 513)
 
 [node name="Music" type="AudioStreamPlayer2D" parent="Player" unique_id=1239518139]
 stream = ExtResource("5_judve")
+volume_db = 10.0
 
 [node name="Player2" parent="." unique_id=1609882602 instance=ExtResource("4_xb3kr")]
