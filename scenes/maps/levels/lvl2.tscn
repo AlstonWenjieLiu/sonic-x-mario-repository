@@ -2998,3 +2998,4 @@ position_smoothing_enabled = true
 [node name="Music" parent="Player" unique_id=1983299558 instance=ExtResource("5_judve")]
 
 [node name="Player2" parent="." unique_id=1609882602 instance=ExtResource("4_xb3kr")]
+position = Vector2(25, 526)
