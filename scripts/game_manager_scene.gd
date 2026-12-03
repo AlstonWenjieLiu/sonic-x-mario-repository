@@ -4,7 +4,6 @@ extends Node
 @onready var mario_scene_path = $"../Player2"
 @onready var current_character = sonic_scene_path
 @onready var camera_scene_path = $"../Player/Camera2D"
-@onready var music_scene_path = $"../Player/Music"
 @onready var coords = Vector2(0, 0)
 @onready var swap = false # this is for the future: wheter there will be moments for character swapping or leaving at the place
 
@@ -26,7 +25,6 @@ func _process(delta):
 		mario_scene_path.get_node("CollisionShape2D").set_deferred("disabled", true)
 		sonic_scene_path.get_node("CollisionShape2D").set_deferred("disabled", false)
 		camera_scene_path.reparent(sonic_scene_path)
-		music_scene_path.reparent(sonic_scene_path)
 		camera_scene_path.position = Vector2.ZERO
 		camera_scene_path = $"../Player/Camera2D"
 		print("Switched to " + str(current_character))
@@ -46,7 +44,6 @@ func _process(delta):
 		sonic_scene_path.get_node("CollisionShape2D").set_deferred("disabled", true)
 		mario_scene_path.get_node("CollisionShape2D").set_deferred("disabled", false)
 		camera_scene_path.reparent(mario_scene_path)
-		music_scene_path.reparent(mario_scene_path)
 		camera_scene_path.position = Vector2.ZERO
 		camera_scene_path = $"../Player2/Camera2D"
 		print("Switched to " + str(current_character))
