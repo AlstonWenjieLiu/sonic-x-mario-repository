@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dqpwx25827a7c" path="res://scenes/player.tscn" id="2_57dvi"]
 [ext_resource type="Script" uid="uid://dqni1kblntodj" path="res://scripts/game_manager.gd" id="2_iav2e"]
 [ext_resource type="PackedScene" uid="uid://bq65ohyvuyyal" path="res://scenes/mario.tscn" id="4_xb3kr"]
+[ext_resource type="PackedScene" uid="uid://bsliemlx2tmoa" path="res://scenes/maps/mario_lvl_1/music.tscn" id="5_judve"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_57dvi"]
 texture = ExtResource("1_ty0hm")
@@ -2993,5 +2994,7 @@ position = Vector2(75, 513)
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=813241517]
 zoom = Vector2(1.5, 1.5)
 position_smoothing_enabled = true
+
+[node name="Music" parent="Player" unique_id=1983299558 instance=ExtResource("5_judve")]
 
 [node name="Player2" parent="." unique_id=1609882602 instance=ExtResource("4_xb3kr")]
