@@ -2995,7 +2995,7 @@ position = Vector2(75, 513)
 zoom = Vector2(1.5, 1.5)
 position_smoothing_enabled = true
 
-[node name="MusicM1" type="AudioStreamPlayer2D" parent="Player" unique_id=1239518139]
+[node name="Music" type="AudioStreamPlayer2D" parent="Player" unique_id=1239518139]
 stream = ExtResource("5_judve")
 volume_db = 10.0
 autoplay = true
